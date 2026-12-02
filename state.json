@@ -1,8 +1,8 @@
 {
   "version": 3,
   "created": "2026-09-13T16:34:01.246224-04:00",
-  "last_slot": "2026-11-30T22:30",
-  "last_success": "2026-11-30T22:46:22.418208-05:00",
+  "last_slot": "2026-12-02T06:30",
+  "last_success": "2026-12-02T06:44:34.587438-05:00",
   "models": {
     "A": {
       "cash": 94519.00033569336,
@@ -4445,6 +4445,12 @@
           "nav": 94519.00033569336,
           "stale": 0,
           "drawdown": -0.06669102164644691
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 94519.00033569336,
+          "stale": 0,
+          "drawdown": -0.06669102164644691
         }
       ],
       "fees": 10.0,
@@ -8670,6 +8676,12 @@
           "nav": 88886.00077819824,
           "stale": 0,
           "drawdown": -0.11565017631879171
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 88886.00077819824,
+          "stale": 0,
+          "drawdown": -0.11565017631879171
         }
       ],
       "fees": 28.0,
@@ -12288,6 +12300,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -13019,6 +13045,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88536.00047302246,
+          "stale": 2,
+          "drawdown": -0.11879049205220948
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88536.00047302246,
           "stale": 2,
           "drawdown": -0.11879049205220948
@@ -16801,6 +16833,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -17532,6 +17578,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88698.00047302246,
+          "stale": 2,
+          "drawdown": -0.1185029071870718
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88698.00047302246,
           "stale": 2,
           "drawdown": -0.1185029071870718
@@ -21254,6 +21306,13 @@
           "ticker": "MSTR",
           "contract": "MSTR261204P00110000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -21985,6 +22044,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 87715.0,
+          "stale": 1,
+          "drawdown": -0.12696200893790244
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 87715.0,
           "stale": 1,
           "drawdown": -0.12696200893790244
@@ -25319,6 +25384,13 @@
           "ticker": "MSTR",
           "contract": "MSTR261204P00110000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -26050,6 +26122,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 92700.0,
+          "stale": 1,
+          "drawdown": -0.07734570174478206
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 92700.0,
           "stale": 1,
           "drawdown": -0.07734570174478206
@@ -29671,6 +29749,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -30402,6 +30494,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88536.00047302246,
+          "stale": 2,
+          "drawdown": -0.11879049205220948
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88536.00047302246,
           "stale": 2,
           "drawdown": -0.11879049205220948
@@ -31871,6 +31969,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -32611,6 +32715,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
@@ -33761,6 +33871,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
@@ -38412,6 +38528,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 92833.00036621094,
+          "stale": 0,
+          "drawdown": -0.08115250251196715
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 92833.00036621094,
           "stale": 0,
           "drawdown": -0.08115250251196715
@@ -43101,6 +43223,12 @@
           "nav": 93978.00030517578,
           "stale": 0,
           "drawdown": -0.0717397071821122
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 93978.00030517578,
+          "stale": 0,
+          "drawdown": -0.0717397071821122
         }
       ],
       "fees": 10.0,
@@ -47494,6 +47622,20 @@
           "ticker": "NEM",
           "contract": "NEM261204P00117000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "GLW",
+          "contract": "GLW261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "NEM",
+          "contract": "NEM261204P00117000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -48213,6 +48355,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 96646.00103759766,
+          "stale": 2,
+          "drawdown": -0.048178996655462436
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 96646.00103759766,
           "stale": 2,
           "drawdown": -0.048178996655462436
@@ -52279,6 +52427,27 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -52758,6 +52927,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 85305.00071716309,
+          "stale": 3,
+          "drawdown": -0.14694999282836918
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 85305.00071716309,
           "stale": 3,
           "drawdown": -0.14694999282836918
@@ -56865,6 +57040,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -57344,6 +57533,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 84452.0007019043,
+          "stale": 2,
+          "drawdown": -0.15547999298095705
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 84452.0007019043,
           "stale": 2,
           "drawdown": -0.15547999298095705
@@ -61839,6 +62034,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 83510.00050354004,
+          "stale": 0,
+          "drawdown": -0.16489999496459962
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 83510.00050354004,
           "stale": 0,
           "drawdown": -0.16489999496459962
@@ -66537,6 +66738,12 @@
           "nav": 82888.0005493164,
           "stale": 0,
           "drawdown": -0.1711199945068359
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 82888.0005493164,
+          "stale": 0,
+          "drawdown": -0.1711199945068359
         }
       ],
       "fees": 25.0,
@@ -70796,6 +71003,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -71275,6 +71496,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82891.0007019043,
+          "stale": 2,
+          "drawdown": -0.17108999298095706
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82891.0007019043,
           "stale": 2,
           "drawdown": -0.17108999298095706
@@ -75665,6 +75892,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -76144,6 +76385,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82946.0007019043,
+          "stale": 2,
+          "drawdown": -0.170539992980957
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82946.0007019043,
           "stale": 2,
           "drawdown": -0.170539992980957
@@ -80406,6 +80653,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -80885,6 +81146,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82891.0007019043,
+          "stale": 2,
+          "drawdown": -0.17108999298095706
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82891.0007019043,
           "stale": 2,
           "drawdown": -0.17108999298095706
@@ -85274,6 +85541,13 @@
           "ticker": "MSTR",
           "contract": "MSTR261204P00110000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -85753,6 +86027,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 83061.0007019043,
+          "stale": 1,
+          "drawdown": -0.16938999298095703
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 83061.0007019043,
           "stale": 1,
           "drawdown": -0.16938999298095703
@@ -89983,6 +90263,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -90462,6 +90756,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 83844.0,
+          "stale": 2,
+          "drawdown": -0.16156000000000004
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 83844.0,
           "stale": 2,
           "drawdown": -0.16156000000000004
@@ -94692,6 +94992,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -95171,6 +95485,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 83844.0,
+          "stale": 2,
+          "drawdown": -0.16156000000000004
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 83844.0,
           "stale": 2,
           "drawdown": -0.16156000000000004
@@ -99179,6 +99499,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -99658,6 +99992,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88896.0,
+          "stale": 2,
+          "drawdown": -0.11104000000000003
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88896.0,
           "stale": 2,
           "drawdown": -0.11104000000000003
@@ -103666,6 +104006,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -104145,6 +104499,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88896.0,
+          "stale": 2,
+          "drawdown": -0.11104000000000003
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88896.0,
           "stale": 2,
           "drawdown": -0.11104000000000003
@@ -108211,6 +108571,27 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -108690,6 +109071,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 85305.00071716309,
+          "stale": 3,
+          "drawdown": -0.14694999282836918
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 85305.00071716309,
           "stale": 3,
           "drawdown": -0.14694999282836918
@@ -112797,6 +113184,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -113276,6 +113677,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 84452.0007019043,
+          "stale": 2,
+          "drawdown": -0.15547999298095705
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 84452.0007019043,
           "stale": 2,
           "drawdown": -0.15547999298095705
@@ -114494,6 +114901,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -115709,6 +116122,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -116201,6 +116620,12 @@
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
         }
       ],
       "fees": 0.0,
@@ -116690,6 +117115,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
@@ -117592,6 +118023,12 @@
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
         }
       ],
       "fees": 6.0,
@@ -118488,6 +118925,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
@@ -122555,6 +122998,34 @@
           "ticker": "HOOD",
           "contract": "HOOD261218P00075000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00115000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261218P00075000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -123034,6 +123505,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82938.00071716309,
+          "stale": 4,
+          "drawdown": -0.17061999282836915
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82938.00071716309,
           "stale": 4,
           "drawdown": -0.17061999282836915
@@ -127101,6 +127578,34 @@
           "ticker": "HOOD",
           "contract": "HOOD261218P00075000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00115000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261218P00075000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -127580,6 +128085,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82938.00071716309,
+          "stale": 4,
+          "drawdown": -0.17061999282836915
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82938.00071716309,
           "stale": 4,
           "drawdown": -0.17061999282836915
@@ -132392,6 +132903,41 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00115000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261204P00080000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -132871,6 +133417,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 86075.99990844727,
+          "stale": 5,
+          "drawdown": -0.13924000091552735
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 86075.99990844727,
           "stale": 5,
           "drawdown": -0.13924000091552735
@@ -137683,6 +138235,41 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00115000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261204P00080000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -138162,6 +138749,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 86075.99990844727,
+          "stale": 5,
+          "drawdown": -0.13924000091552735
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 86075.99990844727,
           "stale": 5,
           "drawdown": -0.13924000091552735
@@ -142974,6 +143567,41 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00125000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261204P00080000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -143453,6 +144081,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88027.99990844727,
+          "stale": 5,
+          "drawdown": -0.11972000091552737
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88027.99990844727,
           "stale": 5,
           "drawdown": -0.11972000091552737
@@ -148548,6 +149182,41 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00125000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261204P00080000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -149027,6 +149696,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 87705.99981689453,
+          "stale": 5,
+          "drawdown": -0.12294000183105469
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 87705.99981689453,
           "stale": 5,
           "drawdown": -0.12294000183105469
@@ -153134,6 +153809,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -153607,6 +154296,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 84452.0007019043,
+          "stale": 2,
+          "drawdown": -0.15547999298095705
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 84452.0007019043,
           "stale": 2,
           "drawdown": -0.15547999298095705
@@ -158299,6 +158994,12 @@
           "nav": 82888.0005493164,
           "stale": 0,
           "drawdown": -0.1711199945068359
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 82888.0005493164,
+          "stale": 0,
+          "drawdown": -0.1711199945068359
         }
       ],
       "fees": 25.0,
@@ -162686,6 +163387,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -163159,6 +163874,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82946.0007019043,
+          "stale": 2,
+          "drawdown": -0.170539992980957
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82946.0007019043,
           "stale": 2,
           "drawdown": -0.170539992980957
@@ -167548,6 +168269,13 @@
           "ticker": "MSTR",
           "contract": "MSTR261204P00110000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -168021,6 +168749,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 83061.0007019043,
+          "stale": 1,
+          "drawdown": -0.16938999298095703
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 83061.0007019043,
           "stale": 1,
           "drawdown": -0.16938999298095703
@@ -172251,6 +172985,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -172724,6 +173472,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 83844.0,
+          "stale": 2,
+          "drawdown": -0.16156000000000004
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 83844.0,
           "stale": 2,
           "drawdown": -0.16156000000000004
@@ -176732,6 +177486,20 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -177205,6 +177973,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 88896.0,
+          "stale": 2,
+          "drawdown": -0.11104000000000003
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 88896.0,
           "stale": 2,
           "drawdown": -0.11104000000000003
@@ -181312,6 +182086,20 @@
           "ticker": "PLTR",
           "contract": "PLTR261204P00155000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00110000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00155000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -181785,6 +182573,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 84452.0007019043,
+          "stale": 2,
+          "drawdown": -0.15547999298095705
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 84452.0007019043,
           "stale": 2,
           "drawdown": -0.15547999298095705
@@ -182997,6 +183791,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -183480,6 +184280,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
@@ -184373,6 +185179,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
@@ -188440,6 +189252,34 @@
           "ticker": "HOOD",
           "contract": "HOOD261218P00075000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00115000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261218P00075000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -188913,6 +189753,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 82938.00071716309,
+          "stale": 4,
+          "drawdown": -0.17061999282836915
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 82938.00071716309,
           "stale": 4,
           "drawdown": -0.17061999282836915
@@ -193725,6 +194571,41 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00115000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261204P00080000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -194198,6 +195079,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 86075.99990844727,
+          "stale": 5,
+          "drawdown": -0.13924000091552735
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 86075.99990844727,
           "stale": 5,
           "drawdown": -0.13924000091552735
@@ -199293,6 +200180,41 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "MSTR",
+          "contract": "MSTR261204P00125000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "COIN",
+          "contract": "COIN261204P00130000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261204P00080000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "PLTR",
+          "contract": "PLTR261204P00160000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -199766,6 +200688,12 @@
         },
         {
           "time": "2026-11-30T22:46:22.418208-05:00",
+          "nav": 87705.99981689453,
+          "stale": 5,
+          "drawdown": -0.12294000183105469
+        },
+        {
+          "time": "2026-12-02T06:44:34.587438-05:00",
           "nav": 87705.99981689453,
           "stale": 5,
           "drawdown": -0.12294000183105469
@@ -327345,10 +328273,1577 @@
         }
       },
       "audit_file": "audits/20261130T224621-0500.json.gz"
+    },
+    {
+      "time": "2026-12-02T06:44:33.865489-05:00",
+      "status": "Market closed",
+      "checked": 518,
+      "selected": 0,
+      "candidates": 0,
+      "eligible_underlyings": 0,
+      "stage2_checked": 0,
+      "stage2_successful": 0,
+      "option_scanned": 0,
+      "rolling_fresh_coverage": 0,
+      "warnings": [],
+      "qualifying_contracts": 0,
+      "verified_contracts": 0,
+      "coverage_blocked_contracts": 0,
+      "duration_seconds": 0,
+      "entry_gate": {
+        "allowed": false,
+        "reason": "Market closed"
+      },
+      "pending_retries": 6,
+      "selected_entries": 0,
+      "strategy_diagnostics": {
+        "A": {
+          "strategy": "A",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "B": {
+          "strategy": "B",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "C": {
+          "strategy": "C",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 2,
+          "slots_before": 3,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 3
+        },
+        "D": {
+          "strategy": "D",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 2,
+          "slots_before": 3,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 3
+        },
+        "E": {
+          "strategy": "E",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 1,
+          "slots_before": 4,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 2080,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 51,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 4
+        },
+        "F": {
+          "strategy": "F",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 1,
+          "slots_before": 4,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 51,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 4
+        },
+        "G": {
+          "strategy": "G",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 2,
+          "slots_before": 3,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 3
+        },
+        "H": {
+          "strategy": "H",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "I": {
+          "strategy": "I",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6893,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "J": {
+          "strategy": "J",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 3336,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A40": {
+          "strategy": "A40",
+          "started": "2026-09-14T15:23:18.049635-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6382,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A50": {
+          "strategy": "A50",
+          "started": "2026-09-14T15:23:18.049635-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6270,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A60": {
+          "strategy": "A60",
+          "started": "2026-09-14T15:23:18.049635-04:00",
+          "position_limit": 5,
+          "open_before": 2,
+          "slots_before": 3,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 78,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6064,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 3
+        },
+        "A_P8": {
+          "strategy": "A_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 3,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 167,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 3,
+          "remaining_slots": 5
+        },
+        "A_P10": {
+          "strategy": "A_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 2,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 8
+        },
+        "B_P8": {
+          "strategy": "B_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "B_P10": {
+          "strategy": "B_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "C_P8": {
+          "strategy": "C_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 2,
+          "slots_before": 6,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 6
+        },
+        "C_P10": {
+          "strategy": "C_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 2,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 8
+        },
+        "D_P8": {
+          "strategy": "D_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 2,
+          "slots_before": 6,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 6
+        },
+        "D_P10": {
+          "strategy": "D_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 51,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "E_P8": {
+          "strategy": "E_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 2,
+          "slots_before": 6,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 2080,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 6
+        },
+        "E_P10": {
+          "strategy": "E_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 2,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 2080,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 8
+        },
+        "F_P8": {
+          "strategy": "F_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 2,
+          "slots_before": 6,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 6
+        },
+        "F_P10": {
+          "strategy": "F_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 2,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 8
+        },
+        "G_P8": {
+          "strategy": "G_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 3,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 167,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 3,
+          "remaining_slots": 5
+        },
+        "G_P10": {
+          "strategy": "G_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 2,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 8
+        },
+        "H_P8": {
+          "strategy": "H_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "H_P10": {
+          "strategy": "H_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "I_P8": {
+          "strategy": "I_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6893,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "I_P10": {
+          "strategy": "I_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6893,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "J_P8": {
+          "strategy": "J_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 3336,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "J_P10": {
+          "strategy": "J_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 3336,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "A40_P8": {
+          "strategy": "A40_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 4,
+          "slots_before": 4,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 210,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6382,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 4,
+          "remaining_slots": 4
+        },
+        "A40_P10": {
+          "strategy": "A40_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 4,
+          "slots_before": 6,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 210,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6382,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 4,
+          "remaining_slots": 6
+        },
+        "A50_P8": {
+          "strategy": "A50_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 5,
+          "slots_before": 3,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 247,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6270,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 5,
+          "remaining_slots": 3
+        },
+        "A50_P10": {
+          "strategy": "A50_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 5,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 247,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6270,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 5,
+          "remaining_slots": 5
+        },
+        "A60_P8": {
+          "strategy": "A60_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 5,
+          "slots_before": 3,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 247,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6064,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 5,
+          "remaining_slots": 3
+        },
+        "A60_P10": {
+          "strategy": "A60_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 5,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 247,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6064,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 5,
+          "remaining_slots": 5
+        },
+        "A_P15": {
+          "strategy": "A_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 2,
+          "slots_before": 13,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 13
+        },
+        "B_P15": {
+          "strategy": "B_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "C_P15": {
+          "strategy": "C_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 2,
+          "slots_before": 13,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 13
+        },
+        "D_P15": {
+          "strategy": "D_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 51,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        },
+        "E_P15": {
+          "strategy": "E_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 2,
+          "slots_before": 13,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 2080,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 13
+        },
+        "F_P15": {
+          "strategy": "F_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 2,
+          "slots_before": 13,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 88,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 13
+        },
+        "G_P15": {
+          "strategy": "G_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 2,
+          "slots_before": 13,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 130,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6383,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 2,
+          "remaining_slots": 13
+        },
+        "H_P15": {
+          "strategy": "H_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "I_P15": {
+          "strategy": "I_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6893,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "J_P15": {
+          "strategy": "J_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 3336,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6878,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "A40_P15": {
+          "strategy": "A40_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 4,
+          "slots_before": 11,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 210,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6382,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 4,
+          "remaining_slots": 11
+        },
+        "A50_P15": {
+          "strategy": "A50_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 5,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 247,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6270,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 5,
+          "remaining_slots": 10
+        },
+        "A60_P15": {
+          "strategy": "A60_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 5,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6910,
+          "rejection_counts": {
+            "DTE at exit threshold": 457,
+            "DTE outside current configured range": 6394,
+            "Market closed": 6910,
+            "concentration: ticker already held": 247,
+            "earnings in period": 1621,
+            "earnings unknown": 10,
+            "entry window closed": 6910,
+            "not Stage 1 eligible in current universe": 6910,
+            "open interest": 3780,
+            "score below strategy minimum": 6064,
+            "spread or invalid bid/ask": 3984,
+            "stale data: cache freshness": 6910,
+            "stale data: prior session": 6910,
+            "stale trade data": 2826
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 5,
+          "remaining_slots": 10
+        }
+      },
+      "audit_file": "audits/20261202T064433-0500.json.gz"
     }
   ],
   "last_run": {
-    "time": "2026-11-30T22:46:21.944956-05:00",
+    "time": "2026-12-02T06:44:33.865489-05:00",
     "status": "Market closed",
     "checked": 518,
     "selected": 0,
@@ -328912,7 +331407,7 @@
         "remaining_slots": 10
       }
     },
-    "audit_file": "audits/20261130T224621-0500.json.gz"
+    "audit_file": "audits/20261202T064433-0500.json.gz"
   },
   "candidates": [],
   "universe": {
@@ -592919,9 +595414,9 @@
         "error": "No representative expiry at 30\u201345 DTE"
       }
     ],
-    "time": "2026-11-30T22:46:21.944956-05:00",
+    "time": "2026-12-02T06:44:33.865489-05:00",
     "summary": {
-      "time": "2026-11-30T22:46:21.944956-05:00",
+      "time": "2026-12-02T06:44:33.865489-05:00",
       "status": "Market closed",
       "checked": 518,
       "selected": 0,
@@ -594485,7 +596980,7 @@
           "remaining_slots": 10
         }
       },
-      "audit_file": "audits/20261130T224621-0500.json.gz"
+      "audit_file": "audits/20261202T064433-0500.json.gz"
     },
     "execution": [],
     "path": [
