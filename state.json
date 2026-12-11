@@ -1,8 +1,8 @@
 {
   "version": 3,
   "created": "2026-09-13T16:34:01.246224-04:00",
-  "last_slot": "2026-12-09T23:00",
-  "last_success": "2026-12-09T23:02:28.433786-05:00",
+  "last_slot": "2026-12-11T01:30",
+  "last_success": "2026-12-11T01:32:30.305795-05:00",
   "models": {
     "A": {
       "cash": 94519.00033569336,
@@ -4493,6 +4493,12 @@
           "nav": 94519.00033569336,
           "stale": 0,
           "drawdown": -0.06669102164644691
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 94519.00033569336,
+          "stale": 0,
+          "drawdown": -0.06669102164644691
         }
       ],
       "fees": 10.0,
@@ -8763,6 +8769,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 88886.00077819824,
+          "stale": 0,
+          "drawdown": -0.11565017631879171
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 88886.00077819824,
           "stale": 0,
           "drawdown": -0.11565017631879171
@@ -13215,6 +13227,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 84941.00062561035,
+          "stale": 0,
+          "drawdown": -0.1545719598131764
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 84941.00062561035,
           "stale": 0,
           "drawdown": -0.1545719598131764
@@ -17831,6 +17849,12 @@
           "nav": 85103.00062561035,
           "stale": 0,
           "drawdown": -0.15423067892100784
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 85103.00062561035,
+          "stale": 0,
+          "drawdown": -0.15423067892100784
         }
       ],
       "fees": 20.0,
@@ -22350,6 +22374,12 @@
           "nav": 84524.0,
           "stale": 0,
           "drawdown": -0.1587224174139802
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 84524.0,
+          "stale": 0,
+          "drawdown": -0.1587224174139802
         }
       ],
       "fees": 40.0,
@@ -26478,6 +26508,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 89509.0,
+          "stale": 0,
+          "drawdown": -0.1091061102208597
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 89509.0,
           "stale": 0,
           "drawdown": -0.1091061102208597
@@ -30948,6 +30984,12 @@
           "nav": 84946.00062561035,
           "stale": 0,
           "drawdown": -0.15452219420917124
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 84946.00062561035,
+          "stale": 0,
+          "drawdown": -0.15452219420917124
         }
       ],
       "fees": 19.0,
@@ -32462,6 +32504,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -33250,6 +33298,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
@@ -34448,6 +34502,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
@@ -39147,6 +39207,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 92833.00036621094,
+          "stale": 0,
+          "drawdown": -0.08115250251196715
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 92833.00036621094,
           "stale": 0,
           "drawdown": -0.08115250251196715
@@ -43881,6 +43947,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 93978.00030517578,
+          "stale": 0,
+          "drawdown": -0.0717397071821122
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 93978.00030517578,
           "stale": 0,
           "drawdown": -0.0717397071821122
@@ -49114,6 +49186,12 @@
           "nav": 97644.00106811523,
           "stale": 0,
           "drawdown": -0.03835016379960965
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 97644.00106811523,
+          "stale": 0,
+          "drawdown": -0.03835016379960965
         }
       ],
       "fees": 12.0,
@@ -53301,6 +53379,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -53828,6 +53913,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 81765.00086975098,
+          "stale": 1,
+          "drawdown": -0.1823499913024902
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 81765.00086975098,
           "stale": 1,
           "drawdown": -0.1823499913024902
@@ -58532,6 +58623,12 @@
           "nav": 80862.00085449219,
           "stale": 0,
           "drawdown": -0.1913799914550781
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 80862.00085449219,
+          "stale": 0,
+          "drawdown": -0.1913799914550781
         }
       ],
       "fees": 12.0,
@@ -63072,6 +63169,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 83510.00050354004,
+          "stale": 0,
+          "drawdown": -0.16489999496459962
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 83510.00050354004,
           "stale": 0,
           "drawdown": -0.16489999496459962
@@ -67818,6 +67921,12 @@
           "nav": 82888.0005493164,
           "stale": 0,
           "drawdown": -0.1711199945068359
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 82888.0005493164,
+          "stale": 0,
+          "drawdown": -0.1711199945068359
         }
       ],
       "fees": 25.0,
@@ -72167,6 +72276,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -72694,6 +72810,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 79036.00085449219,
+          "stale": 1,
+          "drawdown": -0.20963999145507817
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 79036.00085449219,
           "stale": 1,
           "drawdown": -0.20963999145507817
@@ -77174,6 +77296,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -77701,6 +77830,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 79091.00085449219,
+          "stale": 1,
+          "drawdown": -0.20908999145507812
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 79091.00085449219,
           "stale": 1,
           "drawdown": -0.20908999145507812
@@ -82053,6 +82188,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -82580,6 +82722,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 79036.00085449219,
+          "stale": 1,
+          "drawdown": -0.20963999145507817
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 79036.00085449219,
           "stale": 1,
           "drawdown": -0.20963999145507817
@@ -87532,6 +87680,12 @@
           "nav": 79156.00085449219,
           "stale": 0,
           "drawdown": -0.20843999145507808
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 79156.00085449219,
+          "stale": 0,
+          "drawdown": -0.20843999145507808
         }
       ],
       "fees": 17.0,
@@ -91834,6 +91988,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -92361,6 +92522,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80703.0,
+          "stale": 1,
+          "drawdown": -0.19296999999999997
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80703.0,
           "stale": 1,
           "drawdown": -0.19296999999999997
@@ -96666,6 +96833,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -97193,6 +97367,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80703.0,
+          "stale": 1,
+          "drawdown": -0.19296999999999997
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80703.0,
           "stale": 1,
           "drawdown": -0.19296999999999997
@@ -101276,6 +101456,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -101803,6 +101990,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 85755.0,
+          "stale": 1,
+          "drawdown": -0.14244999999999997
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 85755.0,
           "stale": 1,
           "drawdown": -0.14244999999999997
@@ -105886,6 +106079,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -106413,6 +106613,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 85755.0,
+          "stale": 1,
+          "drawdown": -0.14244999999999997
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 85755.0,
           "stale": 1,
           "drawdown": -0.14244999999999997
@@ -110603,6 +110809,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -111130,6 +111343,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 81765.00086975098,
+          "stale": 1,
+          "drawdown": -0.1823499913024902
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 81765.00086975098,
           "stale": 1,
           "drawdown": -0.1823499913024902
@@ -115834,6 +116053,12 @@
           "nav": 80862.00085449219,
           "stale": 0,
           "drawdown": -0.1913799914550781
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 80862.00085449219,
+          "stale": 0,
+          "drawdown": -0.1913799914550781
         }
       ],
       "fees": 12.0,
@@ -117094,6 +117319,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
@@ -118360,6 +118591,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -118900,6 +119137,12 @@
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
         }
       ],
       "fees": 0.0,
@@ -119437,6 +119680,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
@@ -120387,6 +120636,12 @@
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
         }
       ],
       "fees": 6.0,
@@ -121331,6 +121586,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
@@ -125556,6 +125817,13 @@
           "ticker": "HOOD",
           "contract": "HOOD261218P00075000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261218P00075000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -126083,6 +126351,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 76155.0008392334,
+          "stale": 1,
+          "drawdown": -0.238449991607666
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 76155.0008392334,
           "stale": 1,
           "drawdown": -0.238449991607666
@@ -130308,6 +130582,13 @@
           "ticker": "HOOD",
           "contract": "HOOD261218P00075000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261218P00075000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -130835,6 +131116,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 76155.0008392334,
+          "stale": 1,
+          "drawdown": -0.238449991607666
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 76155.0008392334,
           "stale": 1,
           "drawdown": -0.238449991607666
@@ -135839,6 +136126,13 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -136366,6 +136660,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 78988.99978637695,
+          "stale": 1,
+          "drawdown": -0.21011000213623043
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 78988.99978637695,
           "stale": 1,
           "drawdown": -0.21011000213623043
@@ -141370,6 +141670,13 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -141897,6 +142204,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 78988.99978637695,
+          "stale": 1,
+          "drawdown": -0.21011000213623043
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 78988.99978637695,
           "stale": 1,
           "drawdown": -0.21011000213623043
@@ -146901,6 +147214,13 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -147428,6 +147748,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80595.99978637695,
+          "stale": 1,
+          "drawdown": -0.19404000213623052
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80595.99978637695,
           "stale": 1,
           "drawdown": -0.19404000213623052
@@ -152715,6 +153041,13 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -153242,6 +153575,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80273.99969482422,
+          "stale": 1,
+          "drawdown": -0.19726000305175784
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80273.99969482422,
           "stale": 1,
           "drawdown": -0.19726000305175784
@@ -157937,6 +158276,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80862.00085449219,
+          "stale": 0,
+          "drawdown": -0.1913799914550781
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80862.00085449219,
           "stale": 0,
           "drawdown": -0.1913799914550781
@@ -162677,6 +163022,12 @@
           "nav": 82888.0005493164,
           "stale": 0,
           "drawdown": -0.1711199945068359
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 82888.0005493164,
+          "stale": 0,
+          "drawdown": -0.1711199945068359
         }
       ],
       "fees": 25.0,
@@ -167154,6 +167505,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -167675,6 +168033,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 79091.00085449219,
+          "stale": 1,
+          "drawdown": -0.20908999145507812
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 79091.00085449219,
           "stale": 1,
           "drawdown": -0.20908999145507812
@@ -172621,6 +172985,12 @@
           "nav": 79156.00085449219,
           "stale": 0,
           "drawdown": -0.20843999145507808
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 79156.00085449219,
+          "stale": 0,
+          "drawdown": -0.20843999145507808
         }
       ],
       "fees": 17.0,
@@ -176923,6 +177293,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -177444,6 +177821,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80703.0,
+          "stale": 1,
+          "drawdown": -0.19296999999999997
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80703.0,
           "stale": 1,
           "drawdown": -0.19296999999999997
@@ -181527,6 +181910,13 @@
           "ticker": "ON",
           "contract": "ON261218P00060000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00060000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -182048,6 +182438,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 85755.0,
+          "stale": 1,
+          "drawdown": -0.14244999999999997
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 85755.0,
           "stale": 1,
           "drawdown": -0.14244999999999997
@@ -186746,6 +187142,12 @@
           "nav": 80862.00085449219,
           "stale": 0,
           "drawdown": -0.1913799914550781
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 80862.00085449219,
+          "stale": 0,
+          "drawdown": -0.1913799914550781
         }
       ],
       "fees": 12.0,
@@ -188003,6 +188405,12 @@
           "nav": 99717.00015258789,
           "stale": 0,
           "drawdown": -0.00755404123782899
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "nav": 99717.00015258789,
+          "stale": 0,
+          "drawdown": -0.00755404123782899
         }
       ],
       "fees": 5.0,
@@ -188534,6 +188942,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 100000.0,
+          "stale": 0,
+          "drawdown": 0.0
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 100000.0,
           "stale": 0,
           "drawdown": 0.0
@@ -189475,6 +189889,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 99413.0,
+          "stale": 0,
+          "drawdown": -0.00635688512628807
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 99413.0,
           "stale": 0,
           "drawdown": -0.00635688512628807
@@ -193700,6 +194120,13 @@
           "ticker": "HOOD",
           "contract": "HOOD261218P00075000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "HOOD",
+          "contract": "HOOD261218P00075000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -194221,6 +194648,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 76155.0008392334,
+          "stale": 1,
+          "drawdown": -0.238449991607666
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 76155.0008392334,
           "stale": 1,
           "drawdown": -0.238449991607666
@@ -199225,6 +199658,13 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -199746,6 +200186,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 78988.99978637695,
+          "stale": 1,
+          "drawdown": -0.21011000213623043
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 78988.99978637695,
           "stale": 1,
           "drawdown": -0.21011000213623043
@@ -205033,6 +205479,13 @@
           "ticker": "ON",
           "contract": "ON261218P00065000",
           "reason": "Hold: fresh quote / expiry close unavailable"
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
+          "action": "HOLD",
+          "ticker": "ON",
+          "contract": "ON261218P00065000",
+          "reason": "Hold: fresh quote / expiry close unavailable"
         }
       ],
       "history": [
@@ -205554,6 +206007,12 @@
         },
         {
           "time": "2026-12-09T23:02:28.433786-05:00",
+          "nav": 80273.99969482422,
+          "stale": 1,
+          "drawdown": -0.19726000305175784
+        },
+        {
+          "time": "2026-12-11T01:32:30.305795-05:00",
           "nav": 80273.99969482422,
           "stale": 1,
           "drawdown": -0.19726000305175784
@@ -345653,10 +346112,1565 @@
         }
       },
       "audit_file": "audits/20261209T230227-0500.json.gz"
+    },
+    {
+      "time": "2026-12-11T01:32:29.845707-05:00",
+      "status": "Market closed",
+      "checked": 518,
+      "selected": 0,
+      "candidates": 0,
+      "eligible_underlyings": 0,
+      "stage2_checked": 0,
+      "stage2_successful": 0,
+      "option_scanned": 0,
+      "rolling_fresh_coverage": 0,
+      "warnings": [],
+      "qualifying_contracts": 0,
+      "verified_contracts": 0,
+      "coverage_blocked_contracts": 0,
+      "duration_seconds": 0,
+      "entry_gate": {
+        "allowed": false,
+        "reason": "Market closed"
+      },
+      "pending_retries": 7,
+      "selected_entries": 0,
+      "strategy_diagnostics": {
+        "A": {
+          "strategy": "A",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "B": {
+          "strategy": "B",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "C": {
+          "strategy": "C",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "D": {
+          "strategy": "D",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "E": {
+          "strategy": "E",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "F": {
+          "strategy": "F",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "G": {
+          "strategy": "G",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "H": {
+          "strategy": "H",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "I": {
+          "strategy": "I",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6948,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "J": {
+          "strategy": "J",
+          "started": "2026-09-13T16:34:01.246224-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A40": {
+          "strategy": "A40",
+          "started": "2026-09-14T15:23:18.049635-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6557,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A50": {
+          "strategy": "A50",
+          "started": "2026-09-14T15:23:18.049635-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6441,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A60": {
+          "strategy": "A60",
+          "started": "2026-09-14T15:23:18.049635-04:00",
+          "position_limit": 5,
+          "open_before": 0,
+          "slots_before": 5,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6232,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 5
+        },
+        "A_P8": {
+          "strategy": "A_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "A_P10": {
+          "strategy": "A_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "B_P8": {
+          "strategy": "B_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "B_P10": {
+          "strategy": "B_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "C_P8": {
+          "strategy": "C_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "C_P10": {
+          "strategy": "C_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "D_P8": {
+          "strategy": "D_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "D_P10": {
+          "strategy": "D_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "E_P8": {
+          "strategy": "E_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "E_P10": {
+          "strategy": "E_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "F_P8": {
+          "strategy": "F_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "F_P10": {
+          "strategy": "F_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "G_P8": {
+          "strategy": "G_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "G_P10": {
+          "strategy": "G_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "H_P8": {
+          "strategy": "H_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "H_P10": {
+          "strategy": "H_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "I_P8": {
+          "strategy": "I_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6948,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "I_P10": {
+          "strategy": "I_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6948,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "J_P8": {
+          "strategy": "J_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 0,
+          "slots_before": 8,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 8
+        },
+        "J_P10": {
+          "strategy": "J_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 0,
+          "slots_before": 10,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 10
+        },
+        "A40_P8": {
+          "strategy": "A40_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 73,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6557,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "A40_P10": {
+          "strategy": "A40_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 73,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6557,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "A50_P8": {
+          "strategy": "A50_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6441,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "A50_P10": {
+          "strategy": "A50_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6441,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "A60_P8": {
+          "strategy": "A60_P8",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 8,
+          "open_before": 1,
+          "slots_before": 7,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6232,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 7
+        },
+        "A60_P10": {
+          "strategy": "A60_P10",
+          "started": "2026-10-04T21:28:53.401325-04:00",
+          "position_limit": 10,
+          "open_before": 1,
+          "slots_before": 9,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6232,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 9
+        },
+        "A_P15": {
+          "strategy": "A_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "B_P15": {
+          "strategy": "B_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "C_P15": {
+          "strategy": "C_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        },
+        "D_P15": {
+          "strategy": "D_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "E_P15": {
+          "strategy": "E_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        },
+        "F_P15": {
+          "strategy": "F_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        },
+        "G_P15": {
+          "strategy": "G_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6590,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "H_P15": {
+          "strategy": "H_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "I_P15": {
+          "strategy": "I_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6948,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "J_P15": {
+          "strategy": "J_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 0,
+          "slots_before": 15,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6926,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 0,
+          "remaining_slots": 15
+        },
+        "A40_P15": {
+          "strategy": "A40_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 73,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6557,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        },
+        "A50_P15": {
+          "strategy": "A50_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6441,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        },
+        "A60_P15": {
+          "strategy": "A60_P15",
+          "started": "2026-10-04T22:19:42.164333-04:00",
+          "position_limit": 15,
+          "open_before": 1,
+          "slots_before": 14,
+          "qualifying_contracts": 0,
+          "verified_contracts": 0,
+          "executed_opens": 0,
+          "rejected_contracts": 6979,
+          "rejection_counts": {
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
+            "Market closed": 6979,
+            "concentration: ticker already held": 46,
+            "earnings in period": 1301,
+            "entry window closed": 6979,
+            "not Stage 1 eligible in current universe": 6979,
+            "open interest": 3736,
+            "score below strategy minimum": 6232,
+            "spread or invalid bid/ask": 4283,
+            "stale data: cache freshness": 6979,
+            "stale data: latest scan unavailable or incomplete": 4,
+            "stale data: prior session": 6979,
+            "stale trade data": 3285
+          },
+          "entry_block_reason": "entry window closed",
+          "open_positions": 1,
+          "remaining_slots": 14
+        }
+      },
+      "audit_file": "audits/20261211T013229-0500.json.gz"
     }
   ],
   "last_run": {
-    "time": "2026-12-09T23:02:27.817784-05:00",
+    "time": "2026-12-11T01:32:29.845707-05:00",
     "status": "Market closed",
     "checked": 518,
     "selected": 0,
@@ -345689,8 +347703,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345718,8 +347732,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345747,8 +347761,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345776,8 +347790,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345805,8 +347819,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345834,8 +347848,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345863,8 +347877,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345892,8 +347906,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345921,8 +347935,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345950,8 +347964,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -345979,8 +347993,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346008,8 +348022,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346037,8 +348051,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346066,8 +348080,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346096,8 +348110,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346125,8 +348139,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346154,8 +348168,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346183,8 +348197,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346213,8 +348227,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346243,8 +348257,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346273,8 +348287,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346302,8 +348316,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346332,8 +348346,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346362,8 +348376,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346392,8 +348406,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346422,8 +348436,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346452,8 +348466,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346481,8 +348495,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346510,8 +348524,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346539,8 +348553,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346568,8 +348582,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346597,8 +348611,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346626,8 +348640,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346655,8 +348669,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 73,
           "earnings in period": 1301,
@@ -346685,8 +348699,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 73,
           "earnings in period": 1301,
@@ -346715,8 +348729,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346745,8 +348759,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346775,8 +348789,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346805,8 +348819,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346835,8 +348849,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346864,8 +348878,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346893,8 +348907,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346923,8 +348937,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -346952,8 +348966,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -346982,8 +348996,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -347012,8 +349026,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -347041,8 +349055,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -347070,8 +349084,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -347099,8 +349113,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -347128,8 +349142,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 73,
           "earnings in period": 1301,
@@ -347158,8 +349172,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -347188,8 +349202,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -347208,7 +349222,7 @@
         "remaining_slots": 14
       }
     },
-    "audit_file": "audits/20261209T230227-0500.json.gz"
+    "audit_file": "audits/20261211T013229-0500.json.gz"
   },
   "candidates": [],
   "universe": {
@@ -612807,9 +614821,9 @@
         "error": "FOXA 2026-12-24: unavailable (Both option sides empty; expiry remains unconfirmed)"
       }
     ],
-    "time": "2026-12-09T23:02:27.817784-05:00",
+    "time": "2026-12-11T01:32:29.845707-05:00",
     "summary": {
-      "time": "2026-12-09T23:02:27.817784-05:00",
+      "time": "2026-12-11T01:32:29.845707-05:00",
       "status": "Market closed",
       "checked": 518,
       "selected": 0,
@@ -612842,8 +614856,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -612871,8 +614885,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -612900,8 +614914,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -612929,8 +614943,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -612958,8 +614972,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 2222,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -612987,8 +615001,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613016,8 +615030,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613045,8 +615059,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613074,8 +615088,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613103,8 +615117,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 4286,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613132,8 +615146,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613161,8 +615175,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613190,8 +615204,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613219,8 +615233,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613249,8 +615263,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613278,8 +615292,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613307,8 +615321,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613336,8 +615350,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613366,8 +615380,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613396,8 +615410,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613426,8 +615440,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613455,8 +615469,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 2222,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613485,8 +615499,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 2222,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613515,8 +615529,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613545,8 +615559,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613575,8 +615589,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613605,8 +615619,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613634,8 +615648,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613663,8 +615677,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613692,8 +615706,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613721,8 +615735,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613750,8 +615764,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 4286,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613779,8 +615793,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 4286,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -613808,8 +615822,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 73,
             "earnings in period": 1301,
@@ -613838,8 +615852,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 73,
             "earnings in period": 1301,
@@ -613868,8 +615882,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613898,8 +615912,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613928,8 +615942,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613958,8 +615972,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -613988,8 +616002,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614017,8 +616031,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614046,8 +616060,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -614076,8 +616090,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614105,8 +616119,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 2222,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 4286,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -614135,8 +616149,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -614165,8 +616179,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614194,8 +616208,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614223,8 +616237,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614252,8 +616266,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 4286,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 5147,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "earnings in period": 1301,
             "entry window closed": 6979,
@@ -614281,8 +616295,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 73,
             "earnings in period": 1301,
@@ -614311,8 +616325,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -614341,8 +616355,8 @@
           "executed_opens": 0,
           "rejected_contracts": 6979,
           "rejection_counts": {
-            "DTE at exit threshold": 1405,
-            "DTE outside current configured range": 5147,
+            "DTE at exit threshold": 2222,
+            "DTE outside current configured range": 5657,
             "Market closed": 6979,
             "concentration: ticker already held": 46,
             "earnings in period": 1301,
@@ -614361,7 +616375,7 @@
           "remaining_slots": 14
         }
       },
-      "audit_file": "audits/20261209T230227-0500.json.gz"
+      "audit_file": "audits/20261211T013229-0500.json.gz"
     },
     "execution": [],
     "path": [
@@ -614385,8 +616399,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614414,8 +616428,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614443,8 +616457,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614472,8 +616486,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614501,8 +616515,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614530,8 +616544,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614559,8 +616573,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614588,8 +616602,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614617,8 +616631,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614646,8 +616660,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614675,8 +616689,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614704,8 +616718,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614733,8 +616747,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614762,8 +616776,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -614792,8 +616806,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614821,8 +616835,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614850,8 +616864,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614879,8 +616893,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -614909,8 +616923,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -614939,8 +616953,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -614969,8 +616983,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -614998,8 +617012,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615028,8 +617042,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615058,8 +617072,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615088,8 +617102,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615118,8 +617132,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615148,8 +617162,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615177,8 +617191,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615206,8 +617220,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615235,8 +617249,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615264,8 +617278,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615293,8 +617307,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615322,8 +617336,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615351,8 +617365,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 73,
           "earnings in period": 1301,
@@ -615381,8 +617395,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 73,
           "earnings in period": 1301,
@@ -615411,8 +617425,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615441,8 +617455,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615471,8 +617485,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615501,8 +617515,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615531,8 +617545,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615560,8 +617574,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615589,8 +617603,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615619,8 +617633,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615648,8 +617662,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 2222,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 4286,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615678,8 +617692,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615708,8 +617722,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615737,8 +617751,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615766,8 +617780,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615795,8 +617809,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 4286,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 5147,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "earnings in period": 1301,
           "entry window closed": 6979,
@@ -615824,8 +617838,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 73,
           "earnings in period": 1301,
@@ -615854,8 +617868,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -615884,8 +617898,8 @@
         "executed_opens": 0,
         "rejected_contracts": 6979,
         "rejection_counts": {
-          "DTE at exit threshold": 1405,
-          "DTE outside current configured range": 5147,
+          "DTE at exit threshold": 2222,
+          "DTE outside current configured range": 5657,
           "Market closed": 6979,
           "concentration: ticker already held": 46,
           "earnings in period": 1301,
@@ -624887,8 +626901,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -624916,8 +626930,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -624945,8 +626959,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -624974,8 +626988,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625003,8 +627017,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 2222,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 4286,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625032,8 +627046,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625061,8 +627075,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625090,8 +627104,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625119,8 +627133,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625148,8 +627162,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 4286,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 5147,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625177,8 +627191,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625206,8 +627220,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625235,8 +627249,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625264,8 +627278,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625294,8 +627308,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625323,8 +627337,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625352,8 +627366,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625381,8 +627395,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625411,8 +627425,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625441,8 +627455,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625471,8 +627485,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625500,8 +627514,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 2222,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 4286,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625530,8 +627544,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 2222,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 4286,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625560,8 +627574,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625590,8 +627604,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625620,8 +627634,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625650,8 +627664,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625679,8 +627693,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625708,8 +627722,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625737,8 +627751,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625766,8 +627780,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625795,8 +627809,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 4286,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 5147,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625824,8 +627838,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 4286,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 5147,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -625853,8 +627867,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 73,
         "earnings in period": 1301,
@@ -625883,8 +627897,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 73,
         "earnings in period": 1301,
@@ -625913,8 +627927,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625943,8 +627957,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -625973,8 +627987,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -626003,8 +628017,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -626033,8 +628047,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626062,8 +628076,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626091,8 +628105,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -626121,8 +628135,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626150,8 +628164,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 2222,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 4286,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -626180,8 +628194,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -626210,8 +628224,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626239,8 +628253,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626268,8 +628282,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626297,8 +628311,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 4286,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 5147,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "earnings in period": 1301,
         "entry window closed": 6979,
@@ -626326,8 +628340,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 73,
         "earnings in period": 1301,
@@ -626356,8 +628370,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
@@ -626386,8 +628400,8 @@
       "executed_opens": 0,
       "rejected_contracts": 6979,
       "rejection_counts": {
-        "DTE at exit threshold": 1405,
-        "DTE outside current configured range": 5147,
+        "DTE at exit threshold": 2222,
+        "DTE outside current configured range": 5657,
         "Market closed": 6979,
         "concentration: ticker already held": 46,
         "earnings in period": 1301,
