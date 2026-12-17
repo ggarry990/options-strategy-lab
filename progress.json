@@ -1,1 +1,1 @@
-{"run_id": "50124385044", "started_at": "2026-12-17T18:19:55.946452+00:00", "updated_at": "2026-12-17T18:19:55.946463+00:00", "stage": "Preparing evaluation", "completed": 0, "total": 0, "ticker": null, "status": "running"}
+{"run_id": "50124385044", "started_at": "2026-12-17T18:19:56.903950+00:00", "updated_at": "2026-12-17T18:20:57.431045+00:00", "stage": "Stage 2 \u2014 ATM IV", "completed": 27, "total": 180, "ticker": "MRVL", "status": "running"}
