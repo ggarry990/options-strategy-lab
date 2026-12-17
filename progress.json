@@ -1,1 +1,1 @@
-{"run_id": "50124385044", "started_at": "2026-12-17T18:19:56.903950+00:00", "updated_at": "2026-12-17T18:27:07.082475+00:00", "stage": "Stage 3 \u2014 full option scans", "completed": 87, "total": 120, "ticker": "HWM", "status": "running"}
+{"run_id": "50124385044", "started_at": "2026-12-17T18:19:56.903950+00:00", "updated_at": "2026-12-17T18:28:10.532778+00:00", "stage": "Verifying entry quotes", "completed": 33, "total": 394, "ticker": "COIN", "status": "running"}
