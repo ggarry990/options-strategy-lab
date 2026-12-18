@@ -1,1 +1,1 @@
-{"run_id": "50356039023", "started_at": "2026-12-18T18:04:07.100364+00:00", "updated_at": "2026-12-18T18:04:07.100376+00:00", "stage": "Preparing evaluation", "completed": 0, "total": 0, "ticker": null, "status": "running"}
+{"run_id": "50356039023", "started_at": "2026-12-18T18:04:07.998755+00:00", "updated_at": "2026-12-18T18:05:08.369733+00:00", "stage": "Stage 2 \u2014 ATM IV", "completed": 39, "total": 180, "ticker": "HPE", "status": "running"}
