@@ -1,1 +1,1 @@
-{"run_id": "51154256258", "started_at": "2026-12-22T19:53:39.278228+00:00", "updated_at": "2026-12-22T19:53:39.278240+00:00", "stage": "Preparing evaluation", "completed": 0, "total": 0, "ticker": null, "status": "running"}
+{"run_id": "51154256258", "started_at": "2026-12-22T19:53:40.198560+00:00", "updated_at": "2026-12-22T19:54:40.804969+00:00", "stage": "Stage 2 \u2014 ATM IV", "completed": 32, "total": 180, "ticker": "TER", "status": "running"}
