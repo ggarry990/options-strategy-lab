@@ -1,1 +1,1 @@
-{"run_id": "51419656591", "started_at": "2026-12-23T19:32:35.980290+00:00", "updated_at": "2026-12-23T19:39:47.370076+00:00", "stage": "Verifying entry quotes", "completed": 153, "total": 349, "ticker": "LYB", "status": "running"}
+{"run_id": "51419656591", "started_at": "2026-12-23T19:32:35.980290+00:00", "updated_at": "2026-12-23T19:40:45.200382+00:00", "stage": "Portfolio constraints and execution", "completed": 0, "total": 0, "ticker": null, "status": "running"}
