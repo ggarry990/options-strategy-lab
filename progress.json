@@ -1,1 +1,1 @@
-{"run_id": "51419656591", "started_at": "2026-12-23T19:32:34.836522+00:00", "updated_at": "2026-12-23T19:32:34.836536+00:00", "stage": "Preparing evaluation", "completed": 0, "total": 0, "ticker": null, "status": "running"}
+{"run_id": "51419656591", "started_at": "2026-12-23T19:32:35.980290+00:00", "updated_at": "2026-12-23T19:33:36.776763+00:00", "stage": "Stage 2 \u2014 ATM IV", "completed": 42, "total": 180, "ticker": "INTC", "status": "running"}
