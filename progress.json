@@ -1,1 +1,1 @@
-{"run_id": "52830628855", "started_at": "2026-12-30T20:12:02.633669+00:00", "updated_at": "2026-12-30T20:12:02.633680+00:00", "stage": "Preparing evaluation", "completed": 0, "total": 0, "ticker": null, "status": "running"}
+{"run_id": "52830628855", "started_at": "2026-12-30T20:12:03.539140+00:00", "updated_at": "2026-12-30T20:13:04.191493+00:00", "stage": "Stage 2 \u2014 ATM IV", "completed": 39, "total": 180, "ticker": "AMAT", "status": "running"}
