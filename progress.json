@@ -1,1 +1,1 @@
-{"run_id": "52830628855", "started_at": "2026-12-30T20:12:03.539140+00:00", "updated_at": "2026-12-30T20:15:07.873615+00:00", "stage": "Stage 2 \u2014 ATM IV", "completed": 173, "total": 180, "ticker": "CNC", "status": "running"}
+{"run_id": "52830628855", "started_at": "2026-12-30T20:12:03.539140+00:00", "updated_at": "2026-12-30T20:16:08.315667+00:00", "stage": "Stage 3 \u2014 full option scans", "completed": 36, "total": 120, "ticker": "TER", "status": "running"}
